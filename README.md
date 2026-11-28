@@ -23,7 +23,7 @@
 <img src="https://i.ibb.co/ZRysX4b6/Screenshot-2026-11-28-154027.png" alt="Screenshot 4" />
 
 ## How I built
-Hakari was built using python especially the slack library and sqlite to hold the numbers which eventually overflowed and I had to stop it at quintillions which people even broke.I built it to create a fun bot everyone could enjoy and recreate a safe capitalist economy
+Hakari was built using python especially the slack library and sqlite to hold the numbers which eventually overflowed and I had to stop it at quintillions which people even broke.I built it to create a fun bot everyone could enjoy and recreate a safe capitalist economy. Try it out using @Hakari on Slack
 
 ## thanks
 No assets were used I used claude to make the texts a little better but its not in the repo.
